@@ -4,10 +4,10 @@ A beginner-friendly AWS project: a **3-tier web application** where students sub
 
 ## Repository
 
-- **GitHub:** [https://github.com/atulyw/edublitz-3tier-web-application](https://github.com/atulyw/edublitz-3tier-web-application)
+- **GitHub:** [[https://github.com/atulyw/edublitz-3tier-web-application.git](https://github.com/sayliyede04-ops/3-Tier-Web-Application.git)](https://github.com/sayliyede04-ops/3-Tier-Web-Application.git)
 - **Clone:**
   ```bash
-  git clone https://github.com/atulyw/edublitz-3tier-web-application.git
+  git clone https://github.com/sayliyede04-ops/3-Tier-Web-Application.git
   cd edublitz-3tier-web-application
   ```
 
